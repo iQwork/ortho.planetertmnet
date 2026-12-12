@@ -1,0 +1,8 @@
+{
+  "name": "منصة الدكتور ياسر ضياء الأسدي - Treatment Planning (Lecture 11)",
+  "description": "منصة الدكتور ياسر ضياء الأسدي التفاعلية لمحاضرة تخطيط علاج تقويم الأسنان Treatment Planning Lecture 11 بالشرح العراقي الدقيق والطبقات اللونية التسعة والترجمة الحرفية الفصحى والمراجعة المركزة وبنك الأسئلة الشامل",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
